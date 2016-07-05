@@ -73,8 +73,8 @@ query_sort_descriptor.ascending = False
 
 query = Query()
 query.record_type = 'Animal'
-query.filter_by = query_filter
-query.sort_by = query_sort_descriptor
+query.filter_by = [query_filter]
+query.sort_by = [query_sort_descriptor]
 result = public_cloud_database.perform_query(query)
 if result.is_failure is True:
     ck.logger.error(
